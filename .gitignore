@@ -125,6 +125,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-**/.vscode/
 
 # End of https://www.gitignore.io/api/django
+config.bat
+node_modules
